@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { HelpSignal, SignalType } from "../types";
+import type { HelpSignal, SignalType } from "../types";
 
 export const AdminPanel: React.FC = () => {
   const [signals, setSignals] = useState<HelpSignal[]>([]);
@@ -76,8 +76,8 @@ export const AdminPanel: React.FC = () => {
               {s.type}
             </span>
             <span className="text-slate-400">
-              {s.createdAt
-                ? new Date(s.createdAt).toLocaleString()
+              {s.created_at
+                ? new Date(s.created_at).toLocaleString()
                 : "Unknown time"}
             </span>
             {s.lat != null && s.lng != null && (

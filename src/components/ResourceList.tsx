@@ -1,5 +1,5 @@
 import React from "react";
-import { Resource } from "../types";
+import type { Resource } from "../types";
 
 interface Props {
   resources: Resource[];
@@ -27,7 +27,7 @@ export const ResourceList: React.FC<Props> = ({ resources }) => {
       {resources.map((r) => {
         const catLabel = CATEGORY_LABEL[r.category] ?? r.category;
         const q = encodeURIComponent(
-          `${r.name} ${r.address ?? ""} ${r.city ?? ""}`
+          `${r.name} ${r.address ?? ""} ${r.city ?? ""}` // Ensure 'city' is optional
         );
         const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${q}`;
 
@@ -46,7 +46,7 @@ export const ResourceList: React.FC<Props> = ({ resources }) => {
             </div>
             <div className="mt-1 text-[11px] text-slate-400 space-x-1">
               {r.address && <span>{r.address}</span>}
-              {r.city && <span>· {r.city}</span>}
+              {r.city && <span>· {r.city}</span>} {/* Ensure 'city' is optional */}
               {r.phone && <span>· {r.phone}</span>}
             </div>
             <div className="mt-1 flex items-center gap-3 text-[11px]">

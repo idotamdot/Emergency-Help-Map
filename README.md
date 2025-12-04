@@ -1,73 +1,38 @@
-# React + TypeScript + Vite
+# 🌍 Emergency Help Map
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# A lightweight, anonymous humanitarian signal network
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![banner](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Humanitarian_aid_map_icon.png/600px-Humanitarian_aid_map_icon.png)
 
-## React Compiler
+The **Emergency Help Map** is a fast, anonymous tool that allows anyone to:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Send a single-tap help signal** (Food, Shelter, Medical, Danger)
+- **See nearby community resources** (shelters, food banks, clinics, safe spaces)
+- **View an admin dashboard aggregating real-time needs**
+- **Help communities coordinate support quickly and safely**
 
-## Expanding the ESLint configuration
+This project aims to serve **hundreds of thousands** of people in crisis, disaster areas, or poverty — with a tool simple enough to use on any phone, even with low connectivity.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Key Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🆘 One-Tap Help Signals
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Users can anonymously report what type of help they need:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- 🍽️ **Food**
+- 🏠 **Shelter**
+- ⚕️ **Medical Help**
+- 🚨 **Danger / Not Safe**
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🗺️ Resource Directory
+
+Admin-curated list of:
+
+- Shelters  
+- Food banks  
+- Medical clinics  
+- WiFi / charging stations

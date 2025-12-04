@@ -2,7 +2,8 @@ import React, { useEffect, useState } from "react";
 import { HelpSignalButtons } from "./components/HelpSignalButtons";
 import { ResourceList } from "./components/ResourceList";
 import { AdminPanel } from "./components/AdminPanel";
-import { Resource, SignalType } from "./types";
+import type { Resource, SignalType } from "./types";
+import { AppLayout } from "./layouts/AppLayout";
 
 const SIGNAL_LABELS: Record<SignalType, string> = {
   FOOD: "I need food",

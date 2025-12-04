@@ -1,5 +1,5 @@
 import React from "react";
-import { SignalType } from "../types";
+import type { SignalType } from "../types";
 
 interface Props {
   sending: boolean;

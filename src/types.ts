@@ -1,22 +1,37 @@
-export type SignalType = "FOOD" | "SHELTER" | "MEDICAL" | "DANGER";
+// =============================================================
+// 🌍 Emergency Help Map — Shared Types
+// These types are used by both the Frontend and the API backend.
+// =============================================================
 
+// 🔥 All valid help signal categories
+export type SignalType =
+  | "FOOD"
+  | "SHELTER"
+  | "MEDICAL"
+  | "DANGER";
+
+// 📌 Structure of a help signal record
 export interface HelpSignal {
-  id: string;
-  type: SignalType;
-  createdAt: string | null;
-  lat: number | null;
-  lng: number | null;
-  note: string | null;
+  id?: number;          // DB primary key
+  type: SignalType;     // Category of request
+  lat: number;          // Latitude (optional by design)
+  lng: number;          // Longitude
+  note?: string;        // Optional user message
+  created_at?: string;  // Timestamp from database
 }
 
+// 📍 Resource listing for community aid
 export interface Resource {
-  id: string;
+  city: string;
+  id?: number;
   name: string;
-  category: string;
-  address?: string | null;
-  city?: string | null;
-  lat?: number | null;
-  lng?: number | null;
-  website?: string | null;
-  phone?: string | null;
+  category: string;      // "FOODBANK" | "SHELTER" | "MEDICAL" | "WIFI" etc.
+  address?: string;
+  lat?: number;
+  lng?: number;
+  description?: string;
+  phone?: string;
+  website?: string;
 }
+
+// 🌐 Generic API response
